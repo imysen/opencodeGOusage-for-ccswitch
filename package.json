@@ -1,0 +1,14 @@
+{
+  "name": "opencode-go-usage",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node proxy.mjs",
+    "refresh": "node refresh-cookie.mjs",
+    "test": "node -e \"fetch('http://127.0.0.1:19876/go-usage').then(r=>r.json()).then(d=>console.log(JSON.stringify(d,null,2)))\""
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}

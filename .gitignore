@@ -1,0 +1,7 @@
+# 含有认证信息，不要上传
+cookie.json
+wrangler.toml
+
+# 依赖
+node_modules/
+pnpm-lock.yaml
